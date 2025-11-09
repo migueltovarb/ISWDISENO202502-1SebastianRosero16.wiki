@@ -23,7 +23,7 @@
 |--------------------|--------------------------|------------------|
 | **RNF005** | Mantenibilidad | El sistema debe permitir la incorporación de nuevas funcionalidades (como combos o promociones) sin afectar los módulos existentes. |
 
-## 3.5 Requerimiento No Funcional — Disponibilidad  
+# 3.5 Requerimiento No Funcional — Disponibilidad  
 
 | **Identificador** | **Atributo de Calidad** | **Descripción** |
 |--------------------|--------------------------|------------------|
