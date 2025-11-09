@@ -1,0 +1,1 @@
+![Plantilla de Mapa de Historias de Usuario (4)](https://github.com/user-attachments/assets/089c5e9c-e23b-4f1d-86be-336c0c3a9872)
