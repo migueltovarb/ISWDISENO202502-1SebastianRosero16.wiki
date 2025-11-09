@@ -17,13 +17,13 @@
 |--------------------|--------------------------|------------------|
 | **RNF004** | Fiabilidad | El sistema debe manejar adecuadamente los errores del servidor, retornando mensajes informativos sin comprometer los datos. |
 
-# 3.4 Requerimiento No Funcional — Mantenibilidad  
+# 3.4 RNF — Mantenibilidad  
 
 | **Identificador** | **Atributo de Calidad** | **Descripción** |
 |--------------------|--------------------------|------------------|
 | **RNF005** | Mantenibilidad | El sistema debe permitir la incorporación de nuevas funcionalidades (como combos o promociones) sin afectar los módulos existentes. |
 
-# 3.5 Requerimiento No Funcional — Disponibilidad  
+# 3.5 RNF — Disponibilidad  
 
 | **Identificador** | **Atributo de Calidad** | **Descripción** |
 |--------------------|--------------------------|------------------|
